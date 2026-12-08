@@ -1,21 +1,47 @@
 {
   "name": "math-tau",
-  "version": "1.0.0",
-  "description": "tau",
-  "main": "src/tau.js",
-  "repository": "https://github.com/anabastos/tau-js",
-  "author": "Ana Luiza Bastos",
-  "scripts": {
-    "test": "mocha --ui bdd --reporter nyan tests/"
-  },
+  "version": "1.1.0",
+  "description": "\u03c4 (tau) = 2\u03c0 \u2014 the circle constant as a number you can just require",
   "keywords": [
     "tau",
+    "pi",
+    "2pi",
     "math",
-    "pi"
+    "circle",
+    "constant"
   ],
   "license": "MIT",
-  "devDependencies": {
-    "mocha": "^4.1.0",
-    "assert": "^1.4.1"
+  "author": "Ana Luiza Portello Bastos <hello@anabastos.me> (https://anabastos.me)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anabastos/tau-js.git"
+  },
+  "homepage": "https://github.com/anabastos/tau-js#readme",
+  "bugs": {
+    "url": "https://github.com/anabastos/tau-js/issues"
+  },
+  "type": "commonjs",
+  "main": "./src/tau.js",
+  "module": "./src/tau.mjs",
+  "types": "./src/tau.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/tau.d.ts",
+      "import": "./src/tau.mjs",
+      "require": "./src/tau.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "prepublishOnly": "npm test"
   }
 }
