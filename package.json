@@ -1,7 +1,7 @@
 {
   "name": "math-tau",
-  "version": "1.1.0",
-  "description": "\u03c4 (tau) = 2\u03c0 \u2014 the circle constant as a number you can just require",
+  "version": "1.1.1",
+  "description": "τ (tau) = 2π — the circle constant as a number you can just require",
   "keywords": [
     "tau",
     "pi",
