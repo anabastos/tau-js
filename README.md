@@ -22,7 +22,11 @@ npm install math-tau
 
 [![Pi is Wrong (Vi Hart)](https://img.youtube.com/vi/PIhNNnW1tUo/hqdefault.jpg)](https://www.youtube.com/watch?v=PIhNNnW1tUo)
 
+▶️ *Vídeo: [Pi is Wrong](https://www.youtube.com/watch?v=PIhNNnW1tUo), da Vi Hart*
+
 [![No, really, pi is wrong: The Tau Manifesto by Michael Hartl](https://img.youtube.com/vi/H69YH5TnNXI/hqdefault.jpg)](https://www.youtube.com/watch?v=H69YH5TnNXI)
+
+▶️ *Vídeo: [No, really, pi is wrong: The Tau Manifesto](https://www.youtube.com/watch?v=H69YH5TnNXI), do Michael Hartl*
 
 ## Usage
 
