@@ -14,27 +14,33 @@
   "author": "Ana Luiza Portello Bastos <hello@anabastos.me> (https://anabastos.me)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anabastos/tau-js.git"
+    "url": "git+https://github.com/anabastos/tau.git"
   },
-  "homepage": "https://github.com/anabastos/tau-js#readme",
+  "homepage": "https://github.com/anabastos/tau#readme",
   "bugs": {
-    "url": "https://github.com/anabastos/tau-js/issues"
+    "url": "https://github.com/anabastos/tau/issues"
   },
   "type": "commonjs",
   "main": "./src/tau.js",
   "module": "./src/tau.mjs",
-  "types": "./src/tau.d.ts",
+  "types": "./src/tau.d.cts",
   "exports": {
     ".": {
-      "types": "./src/tau.d.ts",
-      "import": "./src/tau.mjs",
-      "require": "./src/tau.js"
+      "import": {
+        "types": "./src/tau.d.ts",
+        "default": "./src/tau.mjs"
+      },
+      "require": {
+        "types": "./src/tau.d.cts",
+        "default": "./src/tau.js"
+      }
     },
     "./package.json": "./package.json"
   },
   "files": [
     "src",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "sideEffects": false,
   "engines": {

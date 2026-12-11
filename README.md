@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anabastos/tau-js/master/tau.gif" alt="tau" />
+  <img src="https://raw.githubusercontent.com/anabastos/tau/master/tau.gif" alt="tau" />
   <h3 align="center">TAU</h3>
 </p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/math-tau"><img src="https://img.shields.io/npm/v/math-tau.svg" alt="npm version" /></a>
-  <a href="https://github.com/anabastos/tau-js/actions/workflows/test.yml"><img src="https://github.com/anabastos/tau-js/actions/workflows/test.yml/badge.svg" alt="test" /></a>
+  <a href="https://github.com/anabastos/tau/actions/workflows/test.yml"><img src="https://github.com/anabastos/tau/actions/workflows/test.yml/badge.svg" alt="test" /></a>
 </p>
 
 > The **Greek letter τ (tau)** is a suggested symbol for the circle constant representing the ratio between circumference and radius. The constant is equal to 2π (2 times pi), and approximately 6.28.
-> Source: [math.wikia](http://math.wikia.com/wiki/Tau_(constant))
+> Source: [Wikipedia](https://en.wikipedia.org/wiki/Turn_(angle)#Tau_proposals)
 
 ```bash
 npm install math-tau
@@ -20,7 +20,9 @@ npm install math-tau
 
 **Read the [Tau Manifesto](https://tauday.com/tau-manifesto)!**
 
-[![TAU is (still) wrong video](https://img.youtube.com/vi/jG7vhMMXagQ/0.jpg)](https://www.youtube.com/watch?v=jG7vhMMXagQ)
+[![Pi is Wrong (Vi Hart)](https://img.youtube.com/vi/PIhNNnW1tUo/hqdefault.jpg)](https://www.youtube.com/watch?v=PIhNNnW1tUo)
+
+[![No, really, pi is wrong: The Tau Manifesto by Michael Hartl](https://img.youtube.com/vi/H69YH5TnNXI/hqdefault.jpg)](https://www.youtube.com/watch?v=H69YH5TnNXI)
 
 ## Usage
 
@@ -42,7 +44,7 @@ import { tau, TAU } from 'math-tau';
 
 ### TypeScript
 
-Tipos inclusos (`src/tau.d.ts`), sem precisar de `@types/*`:
+Tipos inclusos para ESM e CommonJS (`src/tau.d.ts` / `src/tau.d.cts`), sem precisar de `@types/*`:
 
 ```typescript
 import tau from 'math-tau'; // 6.283185307179586
@@ -81,7 +83,7 @@ Math.TAU = tau;
 npm test          # node --test (CJS + ESM)
 ```
 
-O CI roda em Node 18, 20, 22 e 24.
+O CI roda em Node 20, 22 e 24 (GitHub Actions).
 
 ## License
 
