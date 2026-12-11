@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anabastos/tau/master/tau.gif" alt="tau" />
+  <img src="https://raw.githubusercontent.com/anabastos/tau-js/master/tau.gif" alt="tau" />
   <h3 align="center">TAU</h3>
 </p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/math-tau"><img src="https://img.shields.io/npm/v/math-tau.svg" alt="npm version" /></a>
-  <a href="https://github.com/anabastos/tau/actions/workflows/test.yml"><img src="https://github.com/anabastos/tau/actions/workflows/test.yml/badge.svg" alt="test" /></a>
+  <a href="https://github.com/anabastos/tau-js/actions/workflows/test.yml"><img src="https://github.com/anabastos/tau-js/actions/workflows/test.yml/badge.svg" alt="test" /></a>
 </p>
 
 > The **Greek letter τ (tau)** is a suggested symbol for the circle constant representing the ratio between circumference and radius. The constant is equal to 2π (2 times pi), and approximately 6.28.

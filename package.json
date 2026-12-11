@@ -14,11 +14,11 @@
   "author": "Ana Luiza Portello Bastos <hello@anabastos.me> (https://anabastos.me)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anabastos/tau.git"
+    "url": "git+https://github.com/anabastos/tau-js.git"
   },
-  "homepage": "https://github.com/anabastos/tau#readme",
+  "homepage": "https://github.com/anabastos/tau-js#readme",
   "bugs": {
-    "url": "https://github.com/anabastos/tau/issues"
+    "url": "https://github.com/anabastos/tau-js/issues"
   },
   "type": "commonjs",
   "main": "./src/tau.js",
