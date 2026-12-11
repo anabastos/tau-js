@@ -23,25 +23,31 @@
   "type": "commonjs",
   "main": "./src/tau.js",
   "module": "./src/tau.mjs",
-  "types": "./src/tau.d.ts",
+  "types": "./src/tau.d.cts",
   "exports": {
     ".": {
-      "types": "./src/tau.d.ts",
-      "import": "./src/tau.mjs",
-      "require": "./src/tau.js"
+      "import": {
+        "types": "./src/tau.d.ts",
+        "default": "./src/tau.mjs"
+      },
+      "require": {
+        "types": "./src/tau.d.cts",
+        "default": "./src/tau.js"
+      }
     },
     "./package.json": "./package.json"
   },
   "files": [
     "src",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "sideEffects": false,
   "engines": {
     "node": ">=18"
   },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test",
     "prepublishOnly": "npm test"
   }
 }
