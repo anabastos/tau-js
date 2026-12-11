@@ -48,7 +48,7 @@ import { tau, TAU } from 'math-tau';
 
 ### TypeScript
 
-Tipos inclusos para ESM e CommonJS (`src/tau.d.ts` / `src/tau.d.cts`), sem precisar de `@types/*`:
+Tipos inclusos para ESM e CommonJS (`src/tau.d.mts` / `src/tau.d.cts`), sem precisar de `@types/*`:
 
 ```typescript
 import tau from 'math-tau'; // 6.283185307179586
